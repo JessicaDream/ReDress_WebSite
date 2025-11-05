@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 60px; /* Ajuste en fonction de la hauteur du header pour éviter le chevauchement du contenu */
+}
+
+/* Styles du header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre pour séparer du contenu */
+    z-index: 1000; /* Assure que le header reste au-dessus des autres éléments */
+}
+
+/* Logo */
+header img.logo {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Formulaire de recherche */
+header form {
+    flex-grow: 1;
+    margin: 0 20px;
+    display: flex;
+    justify-content: center;
+}
+
+header input[type="search"] {
+    width: 100%;
+    max-width: 550px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0px 0px 5px;
+    -webkit-border-radius: 5px 0px 0px 5px;
+    -moz-border-radius: 5px 0px 0px 5px;
+    -ms-border-radius: 5px 0px 0px 5px;
+    -o-border-radius: 5px 0px 0px 5px;
+}
+
+header button[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ff66c4;
+    color: #312f31;
+    cursor: pointer;
+    border-radius: 0px 5px 5px 0px;
+    -webkit-border-radius: 0px 5px 5px 0px;
+    -moz-border-radius: 0px 5px 5px 0px;
+    -ms-border-radius: 0px 5px 5px 0px;
+    -o-border-radius: 0px 5px 5px 0px;
+}
+
+
+/* Conteneur des boutons de connexion et d'inscription */
+header .btn-group {
+    display: flex;
+    align-items: center;
+}
+
+header a {
+    text-decoration: none;
+}
+
+header .btn-group button {
+    padding: 10px 15px;
+    border: 1px solid #312f31; /* Bordure pour créer un effet de séparation */
+    background-color: #fff;
+    color: #312f31;
+    cursor: pointer;
+    border-radius: 5px; /* Coins arrondis pour les boutons */
+    outline: none;
+    margin-right: -1px; /* Évite les doubles bordures */
+}
+
+header .btn-group .btn1 {
+    border-radius: 5px 0px 0px 5px;
+    -webkit-border-radius: 5px 0px 0px 5px;
+    -moz-border-radius: 5px 0px 0px 5px;
+    -ms-border-radius: 5px 0px 0px 5px;
+    -o-border-radius: 5px 0px 0px 5px;
+}
+
+header .btn-group .btn2 {
+    border-radius: 0px 5px 5px 0px;
+    -webkit-border-radius: 0px 5px 5px 0px;
+    -moz-border-radius: 0px 5px 5px 0px;
+    -ms-border-radius: 0px 5px 5px 0px;
+    -o-border-radius: 0px 5px 5px 0px;
+}
+
+header .btn-group :hover{
+    background-color: #ff66c4;
+    color: #fff;
+}
+
+header .ajout button {
+    padding: 10px 15px;
+    border: 1px solid #ff66c4; 
+    background-color: #ff66c4;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px; 
+    outline: none;
+    margin-left: 13px; 
+
+}
+
+i.fas.fa-question-circle {
+    color: #312f31; 
+    font-size: 24px; 
+    margin: 10px; 
+    padding: 5px; 
+}
+
+.categorie {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    position: fixed;
+    top: 70px; 
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #fff; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    z-index: 999;
+}
+
+.categorie a {
+    text-decoration: none; 
+    color: #333; 
+    padding: 0 15px;
+    font-size: 16px; 
+}
+
+.categorie a:hover {
+    color: #fff; 
+    background-color: #312f31;
+}
+/* Styles pour le conteneur */
+.middletop {
+    position: relative;
+    text-align: center;
+}
+
+/* Image avec effet de feuille déchirée */
+.middletop .image1 {
+    width: 100%;
+    height: auto;
+}
+
+.middletop .image2{
+    width: 100%;
+    height: auto;
+    /* Utilisation de clip-path pour un effet de découpe en petites vagues */
+}
+
+
+.middletop h1 {
+    position: absolute;
+    top: 40%; /* Positionner le texte plus haut */
+    left: 20%; /* Décaler vers la gauche */
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+}
+
+/* Bouton dans le texte */
+.middletop h1 .btn3 {
+    background-color: #ff66c4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.middletop h1 .btn3:hover {
+    background-color: #6d0846;
+}
+
+
+/* Responsivité pour les petits écrans */
+@media (max-width: 768px) {
+    .categorie {
+        flex-direction: column; /* Empiler les liens verticalement sur les petits écrans */
+        align-items: flex-start;
+    }
+
+    .categorie a {
+        padding: 10px 0; /* Espacement vertical entre les liens */
+    }
+}
+/* Styles responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    header form {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    header .btn-group {
+        width: 100%;
+        margin: 10px 0 0;
+    }
+
+    header a button {
+        width: 100%;
+        margin: 10px 0;
+    }
+} 

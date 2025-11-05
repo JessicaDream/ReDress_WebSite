@@ -1,0 +1,388 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 60px; /* Ajuste en fonction de la hauteur du header pour éviter le chevauchement du contenu */
+}
+
+/* Styles du header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre pour séparer du contenu */
+    z-index: 1000; /* Assure que le header reste au-dessus des autres éléments */
+}
+
+header img.logo {
+    max-width: 100%;
+    height: auto;
+}
+
+header form {
+    flex-grow: 1;
+    margin: 0 20px;
+    display: flex;
+    justify-content: center;
+}
+
+header input[type="search"] {
+    width: 100%;
+    max-width: 550px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0px 0px 5px;
+}
+
+header button[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ff66c4;
+    color: #312f31;
+    cursor: pointer;
+    border-radius: 0px 5px 5px 0px;
+}
+
+
+/* Conteneur des boutons de connexion et d'inscription */
+header .btn-group {
+    display: flex;
+    align-items: center;
+}
+
+header a {
+    text-decoration: none;
+}
+
+header .btn-group button {
+    padding: 10px 15px;
+    border: 1px solid #312f31; /* Bordure pour créer un effet de séparation */
+    background-color: #fff;
+    color: #312f31;
+    cursor: pointer;
+    border-radius: 5px; /* Coins arrondis pour les boutons */
+    outline: none;
+    margin-right: -1px; /* Évite les doubles bordures */
+}
+
+header .btn-group .btn1 {
+    border-radius: 5px 0px 0px 5px;
+}
+
+header .btn-group .btn2 {
+    border-radius: 0px 5px 5px 0px;
+}
+
+header .btn-group :hover{
+    background-color: #ff66c4;
+    color: #fff;
+}
+
+header .ajout button {
+    padding: 10px 15px;
+    border: 1px solid hsl(323, 100%, 70%); 
+    background-color: #ff66c4;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px; 
+    outline: none;
+    margin-left: 13px; 
+
+}
+
+i.fas.fa-question-circle {
+    color: #312f31; 
+    font-size: 24px; 
+    margin: 10px; 
+    padding: 5px; 
+}
+
+.categorie {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    position: fixed;
+    top: 70px; 
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #fff; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    z-index: 999;
+    margin-bottom: 40px;
+}
+
+.categorie a {
+    text-decoration: none; 
+    color: #333; 
+    padding: 0 15px;
+    font-size: 16px; 
+}
+
+.categorie a:hover {
+    color: #fff; 
+    background-color: #312f31;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.form-container {
+    width: 90%;
+    height: auto;
+    margin-top: 100px;
+    margin: 50px auto;
+    padding: 70px;
+    z-index: 990;
+}
+.product-title {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    gap: 550px; /* Espace entre le label et l'input */
+    margin-bottom: 2px;
+}
+.description{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    gap: 500px; /* Espace entre le label et l'input */
+    margin-bottom: 20px;
+
+}
+.categorie-produit{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    gap: 500px; /* Espace entre le label et l'input */
+    margin-bottom: 20px;
+
+}
+.prix{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    gap: 540px; /* Espace entre le label et l'input */
+    margin-bottom: 20px;
+
+}
+
+.titre{
+    margin-top: 30px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.image {
+    margin-bottom: 15px;
+    color: #ff66c4;
+    width: 100%;
+    background-color: #fff;
+    padding: 70px;
+    margin-top: 15px;
+}
+.annonce{
+    color: #333;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+.cadre{
+    width: 100%;
+    padding: 70px;
+    border: 1px dashed #ff66c4;
+    display: flex;
+    justify-content: center;
+
+}
+
+/* Style du champ d'ajout d'images avec une icône "plus" */
+.image label i {
+    font-size: 20px;
+    color: #ff66c4; 
+    margin-right: 8px;
+}
+
+input[type="file"] {
+    display: none; 
+}
+input[type="text"], input[type="number"], textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+
+}
+
+
+
+input[type="file"] {
+    margin-top: 5px;
+}
+
+.form-group img {
+    max-width: 100px;
+    margin-top: 10px;
+}
+
+.form-group .checkbox-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-group .checkbox-container label {
+    font-weight: normal;
+}
+
+.btn4{
+    background-color: #ff66c4;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn5{
+    background-color: #fff;
+    color: #ff66c4;
+    padding: 10px 15px;
+    border: 1px solid #ff66c4;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 10px; 
+    margin-top: 20px; 
+}
+
+button:hover {
+    background-color: #74134f;
+}
+
+.custom-select-wrapper {
+    position: relative;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.custom-select {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border: none;
+    cursor: pointer;
+}
+
+.select-trigger {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    margin-bottom: 20px;
+
+}
+.cat{
+    margin-right: 200px;
+}
+
+.select-trigger i {
+    font-size: 14px;
+}
+
+.custom-options {
+    position: absolute;
+    width: 100%;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+    display: none; /* Masqué par défaut */
+    z-index: 1000;
+}
+
+.custom-option {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+
+.custom-option i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.custom-option:hover {
+    background-color: #f0f0f0;
+}
+
+/* Afficher les options lorsque le sélecteur est activé */
+.custom-select.open .custom-options {
+    display: block;
+}
+
+/* Styles responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    header form {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    header .btn-group {
+        width: 100%;
+        margin: 10px 0 0;
+    }
+
+    header a button {
+        width: 100%;
+        margin: 10px 0;
+    }
+} 
+/* Responsivité pour les petits écrans */
+@media (max-width: 768px) {
+    .categorie {
+        flex-direction: column; /* Empiler les liens verticalement sur les petits écrans */
+        align-items: flex-start;
+    }
+
+    .categorie a {
+        padding: 10px 0; /* Espacement vertical entre les liens */
+    }
+}

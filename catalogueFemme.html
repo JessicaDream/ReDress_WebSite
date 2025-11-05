@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styleCatalogue.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <a href="index.html"> <img src="Static/Images/logo.png" alt="logo" class="logo" width="150" height="100"> </a>
+        <form action="/search" method="GET">
+            <input type="search" name="query" placeholder="Rechercher des articles">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="btn-group">
+            <button type="button" class="btn1" onclick="openPopup()">Se connecter</button>
+            <button type="button" class="btn2" onclick="openPopup()">S'inscrire</button>
+        </div>
+        <div class="ajout">
+            <a href="ajoutproduit.html"> <button type="button"> Ajouter des articles</button></a>
+        </div>
+        <a href="supportclient" class="help"> <i class="fas fa-question-circle"></i></a>
+    </header>
+
+    <div class="categorie">
+        <a href="catalogueFemme.html" class="active">Femmes</a>
+        <a href="catalogueHomme.html">Hommes</a>
+        <a href="">Enfants</a>
+        <a href="">Chaussures</a>
+        <a href="">Sacs</a>
+        <a href="">Accessoires</a>
+        <a href="">À propos</a>
+        <a href="">Notre plateforme</a>
+    </div>
+
+
+    <div class="gallery">
+        <img src="Static/Images/photo2.jpg" data-full="Static/Images/photo2.jpg" data-title="Photo 2" alt="Photo 2">
+
+        <img src="Static/Images/photo17.jpg" data-full="Static/Images/photo17.jpg" data-title="Photo 17" alt="Photo 17">
+        <img src="Static/Images/photo14.jpg" data-full="Static/Images/photo14.jpg" data-title="Photo 14" alt="Photo 14">
+        <img src="Static/Images/photo16.jpg" data-full="Static/Images/photo16.jpg" data-title="Photo 16" alt="Photo 16">
+        <img src="Static/Images/photo15.jpg" data-full="Static/Images/photo15.jpg" data-title="Photo 15" alt="Photo 15">
+        <img src="Static/Images/photo5.jpg" data-full="Static/Images/photo5.jpg" data-title="Photo 5" alt="Photo 5">
+
+        <img src="Static/Images/photo8.jpg" data-full="Static/Images/photo8.jpg" data-title="Photo 8" alt="Photo 8">
+        <img src="Static/Images/photo9.jpg" data-full="Static/Images/photo9.jpg" data-title="Photo 9" alt="Photo 9">
+        <img src="Static/Images/photo11.jpg" data-full="Static/Images/photo11.jpg" data-title="Photo 11" alt="Photo 11">
+        <img src="Static/Images/photo12.jpg" data-full="Static/Images/photo12.jpg" data-title="Photo 12" alt="Photo 12">
+        <img src="Static/Images/photo13.jpg" data-full="Static/Images/photo13.jpg" data-title="Photo 13" alt="Photo 13">
+        <img src="Static/Images/photo4.jpg" data-full="Static/Images/photo4.jpg" data-title="Photo 4" alt="Photo 4">
+
+
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <img id="lightbox-img" src="" alt="Full image">
+        <div id="caption"></div>
+    </div>
+    
+    <script src="scripts.js"></script>
+
+</body>
+</html>

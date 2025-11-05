@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styleCatalogue.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <a href="index.html"> <img src="Static/Images/logo.png" alt="logo" class="logo" width="150" height="100"> </a>
+        <form action="/search" method="GET">
+            <input type="search" name="query" placeholder="Rechercher des articles">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="btn-group">
+            <button type="button" class="btn1" onclick="openPopup()">Se connecter</button>
+            <button type="button" class="btn2" onclick="openPopup()">S'inscrire</button>
+        </div>
+        <div class="ajout">
+            <a href="ajoutproduit.html"> <button type="button"> Ajouter des articles</button></a>
+        </div>
+        <a href="supportclient" class="help"> <i class="fas fa-question-circle"></i></a>
+    </header>
+
+    <div class="categorie">
+        <a href="catalogueFemme.html">Femmes</a>
+        <a href="catalogueHomme.html" class="active">Hommes</a>
+        <a href="">Enfants</a>
+        <a href="">Chaussures</a>
+        <a href="">Sacs</a>
+        <a href="">Accessoires</a>
+        <a href="">À propos</a>
+        <a href="">Notre plateforme</a>
+    </div>
+
+
+    <div class="gallery">
+
+        <img src="Static/Images/photo10.jpg" data-full="Static/Images/photo10.jpg" data-title="Photo 19" alt="Photo 10">
+        <img src="Static/Images/photo1.jpg" data-full="Static/Images/photo1.jpg" data-title="Photo 1" alt="Photo 1">
+        <img src="Static/Images/photo3.jpg" data-full="Static/Images/photo3.jpg" data-title="Photo 3" alt="Photo 3">
+        <img src="Static/Images/photo19.jpg" data-full="Static/Images/photo19.jpg" data-title="Photo 19" alt="Photo 19">
+        <img src="Static/Images/photo20.jpg" data-full="Static/Images/photo20.jpg" data-title="Photo 20" alt="Photo 20">
+        <img src="Static/Images/photo6.jpg" data-full="Static/Images/photo6.jpg" data-title="Photo 6" alt="Photo 6">
+        <img src="Static/Images/photo7.jpg" data-full="Static/Images/photo7.jpg" data-title="Photo 7" alt="Photo 7">
+
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <img id="lightbox-img" src="" alt="Full image">
+        <div id="caption"></div>
+    </div>
+    
+    <script src="scripts.js"></script>
+
+</body>
+</html>
